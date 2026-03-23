@@ -1,0 +1,17 @@
+
+[package]
+name = "nexcore-pharma-rd"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.85"
+authors = ["NexVigilant Team <team@nexvigilant.com>"]
+license = "LicenseRef-Proprietary"
+description = "Predictive pharmaceutical R&D taxonomy: 24 T2-P primitives, 14 T2-C composites, 8 T3 domain concepts, Chomsky grammar classification, and cross-domain transfer confidence."
+
+[dependencies]
+nexcore-lex-primitiva = { version = "0.1.0", path = "../nexcore-lex-primitiva", registry = "nexcore" }
+serde = { version = "1.0.204", features = ["derive"] }
+serde_json = { version = "1.0.120" }
+
+[lints]
+workspace = true
